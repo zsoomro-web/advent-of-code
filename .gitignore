@@ -1,0 +1,13 @@
+/_build/
+/deps/
+/cover/
+/.elixir_ls/
+/erl_crash.dump
+*.ez
+.DS_Store
+.env
+.env.*
+/inputs/*
+!/inputs/.gitkeep
+/SETUP.md
+/AGENTS.md

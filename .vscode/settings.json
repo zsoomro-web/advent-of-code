@@ -1,0 +1,13 @@
+{
+  "[elixir]": {
+    "editor.defaultFormatter": "JakeBecker.elixir-ls",
+    "editor.formatOnSave": true,
+    "editor.tabSize": 2,
+    "editor.insertSpaces": true
+  },
+  "files.exclude": {
+    "**/_build": true,
+    "**/deps": true,
+    "**/.elixir_ls": true
+  }
+}

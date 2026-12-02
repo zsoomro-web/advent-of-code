@@ -1,0 +1,11 @@
+{
+  "languages": {
+    "Elixir": {
+      "language_servers": [
+        "elixir-ls"
+      ],
+      "format_on_save": "on",
+      "tab_size": 2
+    }
+  }
+}

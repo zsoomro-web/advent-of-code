@@ -1,0 +1,81 @@
+[
+  {
+    "label": "Elixir: run",
+    "command": "mix",
+    "args": [
+      "run",
+      "run.exs",
+      "--source",
+      "$ZED_FILE",
+      "--part",
+      "1"
+    ],
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "save": "all",
+    "reveal": "no_focus",
+    "use_new_terminal": false
+  },
+  {
+    "label": "Elixir: run part 2",
+    "command": "mix",
+    "args": [
+      "run",
+      "run.exs",
+      "--source",
+      "$ZED_FILE",
+      "--part",
+      "2"
+    ],
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "save": "all",
+    "reveal": "no_focus",
+    "use_new_terminal": false
+  },
+  {
+    "label": "Elixir: compile",
+    "command": "mix",
+    "args": [
+      "compile",
+      "--warnings-as-errors"
+    ],
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "save": "all"
+  },
+  {
+    "label": "Elixir: test",
+    "command": "mix",
+    "args": [
+      "test"
+    ],
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "save": "all"
+  },
+  {
+    "label": "Elixir: format",
+    "command": "mix",
+    "args": [
+      "format"
+    ],
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "save": "all"
+  },
+  {
+    "label": "Elixir: check formatting",
+    "command": "mix",
+    "args": [
+      "format",
+      "--check-formatted"
+    ],
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "save": "all"
+  },
+  {
+    "label": "Elixir: interactive shell",
+    "command": "iex",
+    "args": [
+      "-S",
+      "mix"
+    ],
+    "cwd": "$ZED_WORKTREE_ROOT"
+  }
+]

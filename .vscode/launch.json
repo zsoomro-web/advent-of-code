@@ -1,0 +1,18 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "mix_task",
+      "name": "mix test",
+      "request": "launch",
+      "task": "test",
+      "taskArgs": [
+        "--trace"
+      ],
+      "env": {
+        "MIX_ENV": "test"
+      },
+      "projectDir": "${workspaceFolder}"
+    }
+  ]
+}
