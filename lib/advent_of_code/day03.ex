@@ -18,7 +18,7 @@ defmodule AdventOfCode.Day03 do
 
       row
       |> Enum.with_index()
-      |> Enum.sum_by(fn {cell, col_index} ->
+      |> Enum.sum_by(fn {_cell, col_index} ->
         col_space = column_length - col_index - 1
         expansion_space = min(row_space, col_space)
 
@@ -79,7 +79,7 @@ defmodule AdventOfCode.Day03 do
 
       row
       |> Enum.with_index()
-      |> Enum.sum_by(fn {cell, col_index} ->
+      |> Enum.sum_by(fn {_cell, col_index} ->
         expansion_space = min(row_space, column_length - 1)
 
         Enum.sum_by(1..expansion_space//1, fn offset ->
