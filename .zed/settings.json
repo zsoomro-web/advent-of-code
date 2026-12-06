@@ -5,7 +5,18 @@
         "elixir-ls"
       ],
       "format_on_save": "on",
-      "tab_size": 2
+      "tab_size": 2,
+      "formatter": {
+        "external": {
+          "command": "/bin/zsh",
+          "arguments": [
+            "-lc",
+            "exec mix format --stdin-filename \"$1\" -",
+            "zed-elixir-format",
+            "{buffer_path}"
+          ]
+        }
+      }
     }
   }
 }
